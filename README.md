@@ -5,7 +5,7 @@ Third-year Computer Science student at PES University with interests in Generati
 
 Passionate about building AI-powered applications, multi-agent workflows and technology-driven solutions to real-world problems.
 
-**Founder of WelNex | Former Academic Trainee at KPMG | Founder of FORGENT**
+**Founder of WelNex | Former Academic Trainee at KPMG**
 
 ---
 
