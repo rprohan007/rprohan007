@@ -133,15 +133,6 @@ An education and discovery platform focused on making alternative investments mo
 
 ---
 
-### 🏭 PRISM — Enterprise Innovation Research
-
-- Designed a research framework for identifying AI-driven innovation opportunities in enterprise systems.
-- Explored SAP-agnostic automation and intelligent enterprise workflows.
-- Evaluated business feasibility, ROI, KPIs and implementation strategies.
-- Proposed a future roadmap involving multi-agent orchestration and enterprise AI integration.
-
----
-
 ### 🏢 MSMEOS — MSME Management Platform
 
 - Worked on frontend development for an integrated MSME management platform.
@@ -201,7 +192,6 @@ An education and discovery platform focused on making alternative investments mo
 
 ## 🌐 Connect with Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/rprohan007)
-[![WelNex](https://img.shields.io/badge/WelNex-00695C?style=flat-square&logo=googlechrome&logoColor=white)](https://www.welnex.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rohanrp007/)
 
 📍 Bangalore, India
